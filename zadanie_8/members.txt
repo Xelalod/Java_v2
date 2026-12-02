@@ -1,0 +1,12 @@
+1;Alice;Gold;12
+2;Bob;Silver;6
+3;Charlie;Gold;24
+4;David;Bronze;3
+5;Eve;Silver;12
+6;Frank;Gold;36
+7;Grace;Bronze;1
+8;Heidi;Gold;12
+broken_line_without_semicolons
+9;Ivan;Platinum;48
+10;Judy;Silver;6
+11;Mallory;Bronze;2
