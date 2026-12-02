@@ -1,5 +1,5 @@
 //      Entity / поля	        Фильтр + сортировка	    groupingBy    findBest	         java.time
-// Member(name,plan,months)	      months≥6 → name	       plan	     max months	  дата окончания абонемента
+// Member(name,plan,months)	      months≥6 → name	       plan	     max months	  дата окончания абонементa
 
 package org.example;
 
