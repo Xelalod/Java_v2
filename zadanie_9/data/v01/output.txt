@@ -1,0 +1,2 @@
+item1, stock == 0
+item3, stock == 0
